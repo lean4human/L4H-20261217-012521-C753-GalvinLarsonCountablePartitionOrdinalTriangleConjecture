@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012521-C753-GalvinLarsonCountablePartitionOrdinalTriangleConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "87de64c225bb09cb9ae80b51f015b54184e257c71802b0eb1f53306e070ff0ea",
+      "source": {
+        "revision": "b257aeb664bcee28d74b2483b9587cf15d183ea5",
+        "path": "README.md",
+        "sha256": "91e045173c9612804d6b936473139416a27d7e6ebb9a3184636af50232d501da",
+        "authors": [
+          "Fred Galvin",
+          "Jean Larson"
+        ],
+        "locator": "Galvin and Larson, Pinning countable ordinals, page 357, paragraph beginning In this paper, we answer a question raised by Specker. Triangle specialization as formulated in the notes to Erdős Problem 592.",
+        "prior_credit": "Galvin and Larson’s Theorem 9 gives the necessary form up to the listed small exceptions. Schipperus’s Theorem 29, part (3), supplies the upper bound of three summands for the classical partition ordinal condition according to the cited account by Duman and coauthors.\nGalvin 与 Larson 的定理 9 给出必要形式，并列出小序数例外。Duman 等人援引 Schipperus 的定理 29 第（3）项，给出经典划分序数中加项数至多为三的必要条件。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $\\beta=\\omega^\\gamma$ be a countable ordinal with $\\beta\\geq 3$ and $\\gamma$ countable. Put $\\alpha=\\omega^\\beta$. Every red–blue coloring of the unordered pairs from $\\alpha$ has either a red homogeneous subset of order type $\\alpha$ or a blue triangle. In partition notation, for every such $\\gamma$ the claim is $\\omega^{(\\omega^\\gamma)}\\to(\\omega^{(\\omega^\\gamma)},3)^2$.",
+          "title": "Galvin and Larson’s countable partition ordinal conjecture for blue triangles",
+          "value": "This records a specific proposed sufficient condition for the countable classification. A single counterexample to the stated condition settles this conjecture and leaves the classification of the other ordinals as a separate question."
+        },
+        "zh": {
+          "statement": "设 $\\beta=\\omega^\\gamma$ 是可数序数，满足 $\\beta\\geq 3$，其中 $\\gamma$ 可数。令 $\\alpha=\\omega^\\beta$。任意将 $\\alpha$ 中的无序对染成红色或蓝色，必有一个序型为 $\\alpha$ 的红色齐次子集，或一个蓝色三角形。用划分记号表示，即对所有这样的 $\\gamma$ 都有 $\\omega^{(\\omega^\\gamma)}\\to(\\omega^{(\\omega^\\gamma)},3)^2$。",
+          "title": "Galvin 与 Larson 的可数划分序数猜想的蓝色三角形情形",
+          "value": "明确记录可数序数分类中提出的一项充分条件。一个满足该条件的反例即可否证这一猜想，其余序数仍需逐类判定。"
+        }
+      }
+    }
+  }
 }
